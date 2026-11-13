@@ -74,6 +74,40 @@ const messages: Record<string, string> = {
   "field.mobile": "Mobile",
   "field.code": "Verification code",
 
+  // Active sessions
+  "sessions.title": "Active sessions",
+  "sessions.description": "Sign-in and access IP records for your account; revoke suspicious sessions",
+  "sessions.col.client": "Client",
+  "sessions.col.location": "Location",
+  "sessions.col.ip": "IP",
+  "sessions.col.kind": "Type",
+  "sessions.col.createdAt": "Created",
+  "sessions.col.lastSeenAt": "Last active",
+  "sessions.col.actions": "Actions",
+  "sessions.current": "Current",
+  "sessions.revoked": "Revoked",
+  "sessions.kind.login": "Sign-in",
+  "sessions.kind.access": "Access",
+  "sessions.location.unknown": "Unknown",
+  "sessions.client.web": "Web",
+  "sessions.client.android": "Android",
+  "sessions.client.ios": "iOS",
+  "sessions.client.harmony": "HarmonyOS",
+  "sessions.client.unknown": "Unknown",
+  "sessions.action.revoke": "Revoke",
+  "sessions.action.batchRevoke": "Revoke selected",
+  "sessions.action.refresh": "Refresh",
+  "sessions.selectAll": "Select all sessions on this page",
+  "sessions.revoke.title": "Revoke session",
+  "sessions.revoke.desc": "The session ends immediately and that device must sign in again.",
+  "sessions.revoke.descCurrent": "This is your current session; revoking it signs you out.",
+  "sessions.batch.title": "Revoke sessions",
+  "sessions.batch.desc": "Revoke the {count} selected session(s); they end immediately.",
+  "sessions.batch.descCurrent": "This includes your current session; revoking signs you out.",
+  "sessions.revoke.done": "Revoked {count} session(s)",
+  "sessions.empty.title": "No session records",
+  "sessions.empty.desc": "Sign-in and access records appear here",
+
   // Country codes
   "cc.+86": "China Mainland +86",
   "cc.+852": "Hong Kong China +852",
@@ -156,6 +190,7 @@ const messages: Record<string, string> = {
   "error.SOCIAL_LOGIN_RATE_LIMITED": "Too many social sign-in attempts, please try again later",
   "error.PREFERENCE_WRITE_RATE_LIMITED": "Too many preference writes, please slow down",
   "error.ATTEMPTS_RATE_LIMITED": "Too many attempts, please try again later",
+  "error.SESSION_REVOKE_UNAVAILABLE": "Session revocation is unavailable, please try again later",
 };
 
 export default messages;

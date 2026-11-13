@@ -13,5 +13,6 @@ export default defineFrontModule({
     { key: "account/password/index", path: "/account/password", entry: "password", rendering: "client", title: "修改密码" },
     { key: "account/email/index", path: "/account/email", entry: "email", rendering: "client", title: "绑定邮箱" },
     { key: "account/mobile/index", path: "/account/mobile", entry: "mobile", rendering: "client", title: "绑定手机" },
+    { key: "account/sessions/index", path: "/account/sessions", entry: "sessions", rendering: "client", title: "活跃会话" },
   ],
 });

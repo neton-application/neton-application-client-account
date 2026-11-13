@@ -74,6 +74,40 @@ const messages: Record<string, string> = {
   "field.mobile": "手机号",
   "field.code": "验证码",
 
+  // 活跃会话管理
+  "sessions.title": "活跃会话",
+  "sessions.description": "账号的登录与访问 IP 记录，可注销可疑会话",
+  "sessions.col.client": "客户端",
+  "sessions.col.location": "位置",
+  "sessions.col.ip": "IP",
+  "sessions.col.kind": "类型",
+  "sessions.col.createdAt": "创建时间",
+  "sessions.col.lastSeenAt": "最近活跃",
+  "sessions.col.actions": "操作",
+  "sessions.current": "当前",
+  "sessions.revoked": "已注销",
+  "sessions.kind.login": "登录",
+  "sessions.kind.access": "访问",
+  "sessions.location.unknown": "未知",
+  "sessions.client.web": "Web",
+  "sessions.client.android": "Android",
+  "sessions.client.ios": "iOS",
+  "sessions.client.harmony": "HarmonyOS",
+  "sessions.client.unknown": "未知",
+  "sessions.action.revoke": "注销",
+  "sessions.action.batchRevoke": "批量注销",
+  "sessions.action.refresh": "刷新",
+  "sessions.selectAll": "全选本页会话",
+  "sessions.revoke.title": "注销会话",
+  "sessions.revoke.desc": "注销后该会话立即失效，对应设备需要重新登录。",
+  "sessions.revoke.descCurrent": "这是你当前正在使用的会话，注销后会退出登录。",
+  "sessions.batch.title": "批量注销会话",
+  "sessions.batch.desc": "将注销选中的 {count} 个会话，注销后立即失效。",
+  "sessions.batch.descCurrent": "其中包含当前会话，注销后会退出登录。",
+  "sessions.revoke.done": "已注销 {count} 个会话",
+  "sessions.empty.title": "暂无会话记录",
+  "sessions.empty.desc": "登录或访问后会在这里留下记录",
+
   // 国际区号
   "cc.+86": "中国大陆 +86",
   "cc.+852": "中国香港 +852",
@@ -156,6 +190,7 @@ const messages: Record<string, string> = {
   "error.SOCIAL_LOGIN_RATE_LIMITED": "第三方登录尝试过于频繁，请稍后再试",
   "error.PREFERENCE_WRITE_RATE_LIMITED": "偏好写入过于频繁，请稍后再试",
   "error.ATTEMPTS_RATE_LIMITED": "操作过于频繁，请稍后再试",
+  "error.SESSION_REVOKE_UNAVAILABLE": "会话注销服务暂不可用，请稍后再试",
 };
 
 export default messages;
